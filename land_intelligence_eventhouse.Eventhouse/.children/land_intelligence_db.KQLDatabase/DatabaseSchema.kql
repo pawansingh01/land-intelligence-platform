@@ -1,0 +1,8 @@
+// KQL script
+// Use management commands in this script to configure your database items, such as tables, functions, materialized views, and more.
+
+
+.create-merge table ndvi_stats (platform:string, client:string, region:string, year:int, scene_date:string, sensor:string, cloud_cover_pct:real, clear_pixel_pct:real, ndvi_mean:real, ndvi_median:real, ndvi_std:real, vegetation_pct:real) 
+.create-merge table deforestation_stats (platform:string, client:string, region:string, year:int, annual_loss_ha:real, cumulative_loss_ha:real, forest_remaining_ha:real, area_unit:string, annual_loss_pct:real) 
+.create-merge table luc_stats (platform:string, client:string, region:string, year:int, luc_class:int, luc_class_name:string, area_ha:real, area_pct:real, area_unit:string, colour_hex:string) 
+.create-merge table carbon_stats (platform:string, client:string, region:string, year:int, forest_area_ha:real, total_agb:real, total_carbon:real, total_co2e:real, mean_carbon_per_ha:real, carbon_loss:real, area_unit:string, carbon_unit:string) 

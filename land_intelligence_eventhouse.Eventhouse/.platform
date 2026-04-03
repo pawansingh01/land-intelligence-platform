@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Eventhouse",
+    "displayName": "land_intelligence_eventhouse",
+    "description": "land_intelligence_eventhouse"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "cae84738-9675-b27a-4d2f-39f8adf9ca3b"
+  }
+}
