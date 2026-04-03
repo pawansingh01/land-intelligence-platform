@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Map",
+    "displayName": "Land_Intelligence_Platform"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e161df39-f8be-a7af-406c-fa31930aaf2b"
+  }
+}

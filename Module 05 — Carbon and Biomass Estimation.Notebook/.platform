@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Module 05 — Carbon and Biomass Estimation"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2726ebc2-483e-9a68-467a-a499490ea8e2"
+  }
+}

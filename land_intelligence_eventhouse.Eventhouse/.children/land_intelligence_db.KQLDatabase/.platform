@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "KQLDatabase",
+    "displayName": "land_intelligence_db",
+    "description": "land_intelligence_eventhouse"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "472865b5-34ed-99c3-4ff1-2c29e6614f04"
+  }
+}

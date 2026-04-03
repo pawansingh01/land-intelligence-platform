@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Module 01 — Fundamentals"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4bf3df53-d3db-9623-4872-8a1a64244a61"
+  }
+}

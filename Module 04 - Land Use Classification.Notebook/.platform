@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Module 04 - Land Use Classification"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c562283c-a1af-a1e8-41e1-dcd015423395"
+  }
+}

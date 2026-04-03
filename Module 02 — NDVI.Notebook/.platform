@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Module 02 — NDVI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "216da1b2-1606-99e8-43d6-5bd9f0851f87"
+  }
+}
